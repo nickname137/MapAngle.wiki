@@ -2,6 +2,7 @@
 
 This Chrome Extension allows you to place and rotate a compass rose (azimuth image) on Google Maps. Useful for visualizing directions between points.
 
+![](https://github.com/nickname137/MapAngle/blob/main/mapAngle.png)
 ---
 
 ## ✨ Features
